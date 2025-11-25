@@ -1,12 +1,58 @@
-# 🛡️ ScamGuard AI - Advanced Fraud Defense & Career Suite
+<h2 align="center"> 💻👨🏻‍💻ScamGuard AI – Project Snapshots</h2>
 
-![ScamGuard AI Banner](https://via.placeholder.com/1200x400/0f172a/3b82f6?text=ScamGuard+AI+|+Unified+Cyber+Defense)
+### 🧩***The Ultimate AI-Powered Ecosystem for Fraud Detection, Digital Safety, and Career Acceleration.***
 
-> **The Ultimate AI-Powered Ecosystem for Fraud Detection, Digital Safety, and Career Acceleration.**
+***ScamGuard AI is a next-generation web application powered by Google Gemini 2.5 Flash. It provides a unified command center to protect users from modern digital threats (Deepfakes, UPI fraud, Job scams) while empowering their careers with AI-driven tools (ATS Resume Builder, Mock Interviewer).***
+<p align="center">
+<table align="center" border="2" cellspacing="10" cellpadding="10" style="border-color:#00FFFF;">
 
-ScamGuard AI is a next-generation web application powered by **Google Gemini 2.5 Flash**. It provides a unified command center to protect users from modern digital threats (Deepfakes, UPI fraud, Job scams) while empowering their careers with AI-driven tools (ATS Resume Builder, Mock Interviewer).
+  <tr>
+    <td align="center">
+      <img width="1911" height="879" src="https://github.com/user-attachments/assets/0d4609ab-c091-400b-b45e-79c0fe8c683b" />
+    </td>
+    <td align="center">
+      <img width="1919" height="871" src="https://github.com/user-attachments/assets/5fd775ad-3bdd-4be5-a755-56b0b16ab492" />
+    </td>
+  </tr>
 
----
+  <tr>
+    <td align="center">
+      <img width="1919" height="878" src="https://github.com/user-attachments/assets/4c1fe321-455e-4bf4-9bef-bc197c282622" />
+    </td>
+    <td align="center">
+      <img width="1919" height="883" src="https://github.com/user-attachments/assets/1e2d2012-32f1-4c3b-8332-1422505dcbe9" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img width="1919" height="914" src="https://github.com/user-attachments/assets/e65f35cd-494c-4776-b2d1-38a6b15eef27" />
+    </td>
+    <td align="center">
+      <img width="1919" height="927" src="https://github.com/user-attachments/assets/9ef87066-a533-4c2b-b29f-428de0f87157" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img width="1919" height="892" src="https://github.com/user-attachments/assets/05169998-6b38-47da-8110-d8006fe696dc" />
+    </td>
+    <td align="center">
+      <img width="1919" height="882" src="https://github.com/user-attachments/assets/d2315173-46d7-46dd-9c09-798b335c7f0b" />
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" colspan="2">
+      <img width="1911" height="879" src="https://github.com/user-attachments/assets/3a5828d9-9fe0-4921-90d5-dfda9a923c7a" />
+    </td>
+  </tr>
+
+</table>
+</p>
+
+
+
 
 ## 🚀 Key Features
 
@@ -128,6 +174,23 @@ ScamGuard AI is a next-generation web application powered by **Google Gemini 2.5
 
 ---
 
+### 🤝 Connect With Me  
+<p align="left">
+  <a href="https://linkedin.com/in/surajborkute" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:surajborkute@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://wa.me/9518772281" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="https://suraj-borkute-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+---
 ## 🤝 Contributing
 
 Contributions are welcome! Please fork the repository and submit a pull request.
