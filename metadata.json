@@ -1,0 +1,5 @@
+{
+  "name": "ScamGuard AI",
+  "description": "A comprehensive AI-powered security suite to detect fake jobs, phishing attempts, and validate payment details.",
+  "requestFramePermissions": []
+}
